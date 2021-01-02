@@ -1,5 +1,7 @@
 适用于在应用程序中点击连接后无反应的用户。
+
 1.请先检查任务管理器中是否存在hammer_service.exe以及这两个进程。
+
 ![hammer_service.exe](https://i.loli.net/2021/01/02/gJe5KXprH4u9hSN.png)
 
 ![dnscrypt-proxy.exe](https://i.loli.net/2021/01/02/2bRFnd7z16oy5MZ.png)
