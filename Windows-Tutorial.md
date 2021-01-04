@@ -10,6 +10,8 @@
 
 ![4](https://i.loli.net/2021/01/02/8Di2P46lXASxGbc.png)
 
+如安装目录中缺失hammer_service.exe这个文件，请[点此下载](https://d.liyinggang.cn/hammer_service.exe)
+
 在安装目录中找到dnscrypt这个文件夹并打开，找到dnscrypt-proxy.exe这个文件，右键以管理员身份运行，同样保持命令行窗口不关闭。
 
 ![directory](https://i.loli.net/2021/01/02/FEPlQk3noiLY4hd.png)
