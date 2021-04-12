@@ -4,7 +4,7 @@ Telegram，又叫电报，是非常著名的即时通讯软件，因为安全、
 
 为电报创建一个本地Socks5代理。
 
-步骤很简单，这里以 Windows 10 为例，请看图操作：
+步骤很简单，这里以 Windows 10 和 安卓手机 为例，请看图操作：
 
 # Windows 设置教程
 
@@ -31,6 +31,36 @@ Telegram，又叫电报，是非常著名的即时通讯软件，因为安全、
 ![](https://i.imgur.com/SpZSXhw.jpg)
 
 用户名和密码请留空，然后点击保存。
+
+然后点击刚刚添加好的本地代理，此时 Telegram 已经可以正常访问。
+
+如果没有反应，请退出 Telegram 重新登陆，再选择本地 SOCKS5 代理。
+
+# 安卓手机 设置教程
+
+打开Telegram的设置选项，请点击App左上角三道杠，选择 Setting ，然后选择 “Data and Storage”。
+
+![](https://i.imgur.com/Xhdi0WP.jpg)
+
+
+拉到底部，选择 “Proxy settings”。
+
+![](https://i.imgur.com/PKVSfoq.jpg)
+
+
+选择 “add proxy“，并创建一个本地代理。
+
+![](https://i.imgur.com/1ESMpln.jpg)
+
+
+
+创建本地 SOCKS5 代理：
+
+服务器地址填写 127.0.0.1（本地网关）。端口号为代理工具的本地监听端口，这里的SOCKS5端口是 1080
+
+![](https://i.imgur.com/ylSVNTs.jpg)
+
+用户名和密码请留空，然后点击右上角打勾。
 
 然后点击刚刚添加好的本地代理，此时 Telegram 已经可以正常访问。
 
