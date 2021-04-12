@@ -6,19 +6,21 @@ Telegram，又叫电报，是非常著名的即时通讯软件，因为安全、
 
 步骤很简单，这里以 Windows 10 为例，请看图操作：
 
-打开电报的设置选项（Windows 版请点击左上角三道杠），选择设置，然后选择 “高级”。
+# Windows 设置教程
 
-![](https://i.imgur.com/0N2R82n.png)
+打开电报的设置选项（Windows 版请点击左上角三道杠），选择 Setting ，然后选择 “Advanced”。
 
-
-在 “网络与代理” 这一栏选择 “连接类型”。
-
-![](https://i.imgur.com/2zpydm0.png)
+![](https://i.imgur.com/iTPoQhb.jpg)
 
 
-在新的窗口选择 “使用自定义代理“，并创建一个本地代理。
+在 “Network and proxy” 这一栏选择 “connection type”。
 
-![](https://i.imgur.com/dsZP3Xa.png)
+![](https://i.imgur.com/FFXb6E0.jpg)
+
+
+在新的窗口选择 “use custom proxy“，并创建一个本地代理。
+
+![](https://i.imgur.com/9K9aWmE.jpg)
 
 
 
@@ -26,7 +28,7 @@ Telegram，又叫电报，是非常著名的即时通讯软件，因为安全、
 
 服务器地址填写 127.0.0.1（本地网关）。端口号为代理工具的本地监听端口，这里的SOCKS5端口是 1080
 
-![](https://i.imgur.com/maBVsdF.png)
+![](https://i.imgur.com/SpZSXhw.jpg)
 
 用户名和密码请留空，然后点击保存。
 
