@@ -12,6 +12,7 @@ C:\ProgramData\Microsoft\Windows\Start Menu\Programs\StartUp
 <br>
 ![](https://i.imgur.com/afoE7qB.jpg)
 <br>
+
 3.
 请打开HammerVPN的安装路径， 默认安装路径为C:\Program Files (x86)\HammerVPN，找到hammer_service.exe
 右键点选"创建链接"
