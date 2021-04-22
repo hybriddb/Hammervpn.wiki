@@ -3,7 +3,6 @@
 C:\ProgramData\Microsoft\Windows\Start Menu\Programs\StartUp
 在如图所示处输入目标地址后回车。
 
-<br>
 ![](https://i.imgur.com/Y9srgrL.jpg)
 <br>
 
