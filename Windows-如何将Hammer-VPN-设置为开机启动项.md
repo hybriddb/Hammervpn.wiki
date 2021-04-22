@@ -3,11 +3,13 @@
 C:\ProgramData\Microsoft\Windows\Start Menu\Programs\StartUp
 
 在如图所示处输入目标地址后回车。
+<br>
 ![](https://i.imgur.com/Y9srgrL.jpg)
 <br>
 
 2.
 这样就进入到这个界面了。
+<br>
 ![](https://i.imgur.com/afoE7qB.jpg)
 <br>
 3.
@@ -20,9 +22,11 @@ C:\ProgramData\Microsoft\Windows\Start Menu\Programs\StartUp
 5.
 把两个创建出来的链接，剪下粘贴到
 步骤二所打开的界面里，结果如下图
+<br>
 ![](https://i.imgur.com/Ek8mVrB.jpg)
 <br>
 6.
 如果过程中弹出权限选择"继续"即可！
+<br>
 ![](https://i.imgur.com/1X3tgvN.jpg)
 <br>
