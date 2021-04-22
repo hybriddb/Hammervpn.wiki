@@ -1,8 +1,8 @@
 1.
 打开我的电脑，复制下面地址！
 C:\ProgramData\Microsoft\Windows\Start Menu\Programs\StartUp
-
 在如图所示处输入目标地址后回车。
+
 <br>
 ![](https://i.imgur.com/Y9srgrL.jpg)
 <br>
@@ -26,8 +26,10 @@ C:\ProgramData\Microsoft\Windows\Start Menu\Programs\StartUp
 <br>
 ![](https://i.imgur.com/Ek8mVrB.jpg)
 <br>
+
 6.
 如果过程中弹出权限选择"继续"即可！
+
 <br>
 ![](https://i.imgur.com/1X3tgvN.jpg)
 <br>
