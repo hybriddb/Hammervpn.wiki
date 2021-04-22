@@ -28,7 +28,6 @@ C:\ProgramData\Microsoft\Windows\Start Menu\Programs\StartUp
 
 6.
 如果过程中弹出权限选择"继续"即可！
-
 <br>
 ![](https://i.imgur.com/1X3tgvN.jpg)
 <br>
