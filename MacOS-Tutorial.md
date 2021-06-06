@@ -8,19 +8,14 @@
 
 ***
 
-* 复制并粘贴以下命令到终端窗口按回车，输入电脑密码后再点击连接
+* 复制并粘贴以下命令到终端窗口按回车，输入电脑密码后按回车
 * cd /Library/HammerVPN
 * sudo ./hammer-service
 
-![image.png](https://imgur.com/6IJLidT)
+![image.png](https://i.imgur.com/6IJLidT.jpg)
 
 ***
 
-* [点击此处下载缺失的服务进程](https://d.liyinggang.cn/macos/hammer-service)，并粘贴到该目录下
-
-![image.png](https://i.loli.net/2021/01/07/fd6hp1jHcBUEvVk.png)
-
-***
 
 * 之后重新回到App, 点击连接
 
