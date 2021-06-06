@@ -2,15 +2,17 @@
 
 ***
 
-* 在Finder - Applications应用程序 中找到HammerVPN
+* 打开Terminal终端
 
-![image.png](https://i.loli.net/2021/01/07/GCnWhEdMZ2D6waT.png)
+![image.png](https://i.imgur.com/3mCwYzE.jpg)
 
 ***
 
-* 右键选择 Show Original 展示源文件
+* 复制并粘贴以下命令到终端窗口按回车，输入电脑密码后再点击连接
+* cd /Library/HammerVPN
+* sudo ./hammer-service
 
-![image.png](https://i.loli.net/2021/01/07/5GpirNFv284cIb7.png)
+![image.png](https://imgur.com/6IJLidT)
 
 ***
 
