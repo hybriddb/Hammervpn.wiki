@@ -14,6 +14,8 @@
 
 ![image.png](https://i.imgur.com/6IJLidT.jpg)
 
+*再接着输入 sudo ./hammer-service 后按下回车并输入密码
+
 ***
 
 
