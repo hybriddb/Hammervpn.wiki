@@ -9,7 +9,7 @@
 ***
 
 * 复制并粘贴以下命令到终端窗口按回车，输入电脑密码后按回车
-* cd /Library/Hammer VPN
+* cd /Library/HammerVPN
 * sudo ./hammer-service install
 
 ![image.png](https://i.imgur.com/6IJLidT.jpg)
