@@ -37,3 +37,6 @@
 
 6.注册完成。<br>
 ![https://i.imgur.com/WKUEeyc.png](https://i.imgur.com/WKUEeyc.png)<br>
+
+6.点击 Anycast 的下载链接。<br>
+[https://apps.apple.com/hk/app/anycast-accelerator/id1593426873?l=zh](https://apps.apple.com/hk/app/anycast-accelerator/id1593426873?l=zh)
