@@ -1,3 +1,8 @@
+**您可直接通过下方链接购买可用的苹果ID**<br>
+[http://appid123.com/product/7.html](http://appid123.com/product/7.html)<br>
+
+**或是依照以下步骤开始注册ID的流程**<br>
+
 **步骤一(浏览器操作)：**<br>
 1.使用浏览器访问 [https://appleid.apple.com](https://appleid.apple.com), 点击右上角创建您的 Apple ID链接，打开注册页面<br>
 ![](https://i.imgur.com/SLJrzzk.png)<br>
